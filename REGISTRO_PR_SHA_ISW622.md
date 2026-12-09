@@ -12,7 +12,8 @@ Práctica QA de terceros y contribución a software libre
 | Baseline SHA (común) | `e4e283337c8284782d64918b34b922bef70fca08` |
 | Fecha del baseline | 2026-12-05 (commit del 2026-11-30: "Bump github/codeql-action/init from 4.39.4 to 4.39.5") |
 | Build baseline | `mvn -B -ntp` → BUILD SUCCESS · 989 pruebas, 0 fallos, 0 errores, 11 omitidas (EV-A-001) |
-| Ambiente (Valery) | Windows 11 · JDK Eclipse Adoptium 21.0.13 · Apache Maven 3.10.2 |
+| Ambiente (Valery, laptop) | Windows 11 · JDK Eclipse Adoptium 21.0.13 · Apache Maven 3.10.2 |
+| Ambiente (Valery, PC) | Windows 11 · JDK Eclipse Adoptium 21.0.12 · Apache Maven 3.10.2 |
 
 ## Persona A · Valery Salas Vargas
 
@@ -20,8 +21,10 @@ Práctica QA de terceros y contribución a software libre
 |---|---|
 | Fork | https://github.com/valesv24-ui/commons-csv |
 | Issue | https://issues.apache.org/jira/browse/CSV-152 |
-| Ramas | `valesv24-ui:CSV-152-isSet-null` → `apache:master` |
-| Commits de mejora | _pendiente_ (SHA completo + descripción en inglés) |
+| Ramas | `valesv24-ui:CSV-152-isSet-null` → `apache:master` (rama creada desde el baseline `e4e283337c8284782d64918b34b922bef70fca08`) |
+| Commit 1 (test que falla) | `b2e00b185565c6c90635d8dd17f662e18c3fa8cf` · [CSV-152] Add test for CSVRecord.isSet(String) with a null value · RUN-A-002 FAIL (EV-A-003) |
+| Commit 2 (corrección) | `06eb21d7ebb8b652f56a699947db08485ad7e685` · [CSV-152] Check that the value is not null in CSVRecord.isSet(String) · RUN-A-003 PASS (EV-A-004) |
+| Commit 3 (changes.xml) | _pendiente_ |
 | PR final HEAD SHA | _pendiente_ |
 | PR original | _pendiente_ (https://github.com/apache/commons-csv/pull/NUMBER) |
 | Fecha/hora de apertura | _pendiente_ |
@@ -44,6 +47,7 @@ Práctica QA de terceros y contribución a software libre
 
 ## Notas
 
-- Cuentas de Jira solicitadas por el portal de autoservicio de la ASF el 2026-12-05; pendientes de aprobación por el proyecto Commons.
+- Cuentas de Jira solicitadas por el portal de autoservicio de la ASF el 2026-12-05. Cuenta de Valery aprobada (verificada el 2026-12-08).
+- Al 2026-12-09, `upstream/master` avanzó a `a8e8154e2a6deeeac20d9d2ca0938f6eda53d5c2` (23 commits después del baseline; ninguno cambia `CSVRecord.isSet(String)`). Antes de abrir el PR se hará rebase sobre `upstream/master` y se registrará aquí el nuevo SHA base.
 - No usar SHA abreviados. Actualizar el HEAD final si hay pushes posteriores al PR.
 - "PR creado" no equivale a "PR aprobado o fusionado".
