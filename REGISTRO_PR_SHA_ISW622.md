@@ -24,7 +24,8 @@ Práctica QA de terceros y contribución a software libre
 | Ramas | `valesv24-ui:CSV-152-isSet-null` → `apache:master` (rama creada desde el baseline `e4e283337c8284782d64918b34b922bef70fca08`) |
 | Commit 1 (test que falla) | `b2e00b185565c6c90635d8dd17f662e18c3fa8cf` · [CSV-152] Add test for CSVRecord.isSet(String) with a null value · RUN-A-002 FAIL (EV-A-003) |
 | Commit 2 (corrección) | `06eb21d7ebb8b652f56a699947db08485ad7e685` · [CSV-152] Check that the value is not null in CSVRecord.isSet(String) · RUN-A-003 PASS (EV-A-004) |
-| Commit 3 (changes.xml) | _pendiente_ |
+| Commit 3 (changes.xml) | `056529e6ed5aa0bdb044ce4bca861b7a7b0284be` · [CSV-152] Add changes.xml entry |
+| No regresión | `mvn -B -ntp` sobre `056529e6ed5aa0bdb044ce4bca861b7a7b0284be` → BUILD SUCCESS · 990 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-004 PASS (EV-A-005) |
 | PR final HEAD SHA | _pendiente_ |
 | PR original | _pendiente_ (https://github.com/apache/commons-csv/pull/NUMBER) |
 | Fecha/hora de apertura | _pendiente_ |
