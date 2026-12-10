@@ -36,9 +36,14 @@ Práctica QA de terceros y contribución a software libre
 
 | Dato | Valor |
 |---|---|
-| Fork | _pendiente_ |
+| Fork | https://github.com/maykel0/commons-csv |
+| Baseline SHA (Persona B) | `a8e8154e2a6deeeac20d9d2ca0938f6eda53d5c2` (23 commits después del baseline común) |
+| Ambiente | Windows 11 · JDK Eclipse Adoptium 17.0.21 · Apache Maven 3.10.3 · `core.eol=lf` · `JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8` |
+| Build baseline | `mvn` → BUILD SUCCESS · 1648 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-B-05 PASS (EV-B-006), 2026-12-10 |
+| Corridas previas del baseline | RUN-B-02 FAIL, 3 fallos (EV-B-002) · RUN-B-03 FAIL, 3 fallos (EV-B-004) · RUN-B-04 FAIL, 2 fallos (EV-B-005). Causa: saltos de línea CRLF y codificación Cp1252 en Windows |
+| Reproducción del issue | `CSVFormat.RFC4180.format("", "", "", "")` imprime `"",,,` · RUN-B-01 (EV-B-003) |
 | Issue | https://issues.apache.org/jira/browse/CSV-165 |
-| Ramas | `<usuario>:CSV-165-empty-record` → `apache:master` |
+| Ramas | `maykel0:CSV-165-empty-record` → `apache:master` (rama pendiente de crear) |
 | Commits de mejora | _pendiente_ |
 | PR final HEAD SHA | _pendiente_ |
 | PR original | _pendiente_ |
@@ -52,3 +57,4 @@ Práctica QA de terceros y contribución a software libre
 - Al 2026-12-09, `upstream/master` avanzó a `a8e8154e2a6deeeac20d9d2ca0938f6eda53d5c2` (23 commits después del baseline; ninguno cambia `CSVRecord.isSet(String)`). Antes de abrir el PR se hará rebase sobre `upstream/master` y se registrará aquí el nuevo SHA base.
 - No usar SHA abreviados. Actualizar el HEAD final si hay pushes posteriores al PR.
 - "PR creado" no equivale a "PR aprobado o fusionado".
+- Cuenta de Jira de Maykel activa (usuario `maykelmg0311`, verificada el 2026-12-10).

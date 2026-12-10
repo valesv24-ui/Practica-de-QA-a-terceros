@@ -1,0 +1,5 @@
+﻿Apache Maven 3.10.3 (4234abdc589185140e07bdddc1df8641e20288df)
+Maven home: C:\maven\apache-maven-3.10.3
+Java version: 17.0.21, vendor: Eclipse Adoptium, runtime: C:\Program Files\Eclipse Adoptium\jdk-17.0.21.9-hotspot
+Default locale: es_CR, platform encoding: Cp1252, time zone: America/Costa_Rica
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
