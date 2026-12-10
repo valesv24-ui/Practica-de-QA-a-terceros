@@ -1,0 +1,10 @@
+﻿CP-008 "a,b"
+CP-009 "say ""hi"""
+CP-010 "a",,"1"
+CP-011 java.lang.IllegalArgumentException: Quote mode set to NONE but no escape character is set
+CP-012 a\,b
+CP-013
+# line one
+# line two
+
+CP-014 rows=100000 ms=186
