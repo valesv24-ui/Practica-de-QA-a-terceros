@@ -1,0 +1,9 @@
+﻿CP-002 isSet("C")=false isMapped("C")=false
+CP-002 get("C") -> IllegalArgumentException: Mapping for C not found, expected one of [A, B]
+CP-003 size=1 isConsistent=false isSet("B")=false isSet(1)=false
+CP-003 get("B") -> IllegalArgumentException: Index for header 'B' is 1 but CSVRecord only has 1 values!
+CP-004 -> IllegalArgumentException: The header contains a duplicate name: "A" in [A, A]. If this is valid then use CSVFormat.Builder.setDuplicateHeaderMode().
+CP-005 -> UncheckedIOException / CSVException: (startline 1) EOF reached before encapsulated token finished
+CP-006 escrito="=HYPERLINK(""http://evil.example"",""Click"")",1
+CP-006 leido==HYPERLINK("http://evil.example","Click") sinSanitizar=true
+CP-007 len=10485760 ultimo=fin ms=58 memDeltaMB~56 maxHeapMB=16160
