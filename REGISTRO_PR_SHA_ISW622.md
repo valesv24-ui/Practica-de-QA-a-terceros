@@ -32,10 +32,13 @@ Práctica QA de terceros y contribución a software libre
 | Commit 4 (test isSet(int)) | `b2b88994aaed06f8bf00d74b3ad7bb6b10721b17` · [CSV-152] Add test for CSVRecord.isSet(int) with a null value · RUN-A-006 FAIL (EV-A-013) |
 | Commit 5 (fix isSet(int)) | `497806c404fcb849bbaabe4a7631fede14acf7f9` · [CSV-152] Check that the value is not null in CSVRecord.isSet(int) · RUN-A-007 PASS (EV-A-014) |
 | Build final | `mvn -B -ntp` → BUILD SUCCESS · 1650 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-008 PASS (EV-A-015) |
-| PR final HEAD SHA | `497806c404fcb849bbaabe4a7631fede14acf7f9` (antes `5b1525080648d21d80dea4c14863105eaf4caa71`) |
+| Revisión del mantenedor en el PR | 2026-12-11: Gary D. Gregory dejó 3 comentarios (reformular el Javadoc de los dos isSet y unir los dos tests). Atendidos en el commit 6 |
+| Commit 6 (revisión) | `36da0902f7fc60a2a2b4e30728bc9929e0b0042c` · [CSV-152] Reword isSet Javadoc and merge the null value tests |
+| Build tras la revisión | `mvn -B -ntp` → BUILD SUCCESS · 1649 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-015 PASS (EV-A-017) |
+| PR final HEAD SHA | `36da0902f7fc60a2a2b4e30728bc9929e0b0042c` (antes `497806c404fcb849bbaabe4a7631fede14acf7f9` y `5b1525080648d21d80dea4c14863105eaf4caa71`) |
 | PR original | https://github.com/apache/commons-csv/pull/652 · [CSV-152] CSVRecord.isSet(String) returns false when the value is null |
 | Fecha/hora de apertura | 2026-12-11 13:03 (UTC-6) · 2026-12-11T19:03:06Z (EV-A-010) |
-| Estado | Abierto, 5 commits, sin conflictos con la base; en discusión con el mantenedor (al 2026-12-11). PR creado ≠ aprobado o fusionado |
+| Estado | Abierto, 6 commits, sin conflictos con la base; revisado por el mantenedor y comentarios atendidos (al 2026-12-11). PR creado ≠ aprobado o fusionado |
 | CI | Java CI, CodeQL y Dependency Review en "action_required": GitHub Actions espera la aprobación de un mantenedor por ser la primera contribución. Build local equivalente: EV-A-009 |
 
 ## Persona B · Maykel Meoño González
