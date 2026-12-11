@@ -28,10 +28,14 @@ Práctica QA de terceros y contribución a software libre
 | No regresión | `mvn -B -ntp` sobre `056529e6ed5aa0bdb044ce4bca861b7a7b0284be` → BUILD SUCCESS · 990 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-004 PASS (EV-A-005) |
 | Rebase sobre upstream | Base del PR: `a8e8154e2a6deeeac20d9d2ca0938f6eda53d5c2` (upstream/master al 2026-12-11). Conflicto en changes.xml resuelto conservando las entradas de upstream. Commits tras el rebase: test `1acfeb1267cb92de8dee3634efc3fe8ec5f2ca11` · fix `165492a3677f430bb19a31d480a242a3dd24f839` · changes.xml `5b1525080648d21d80dea4c14863105eaf4caa71` |
 | Build post-rebase | `mvn -B -ntp` → BUILD SUCCESS · 1649 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-005 PASS (EV-A-009) |
-| PR final HEAD SHA | `5b1525080648d21d80dea4c14863105eaf4caa71` |
+| Discusión con el mantenedor | 2026-12-11: Gary D. Gregory respondió en CSV-152 que isSet(int) e isSet(String) deben ser consistentes (EV-A-011). Respuesta con la investigación y el enlace al PR (EV-A-012) |
+| Commit 4 (test isSet(int)) | `b2b88994aaed06f8bf00d74b3ad7bb6b10721b17` · [CSV-152] Add test for CSVRecord.isSet(int) with a null value · RUN-A-006 FAIL (EV-A-013) |
+| Commit 5 (fix isSet(int)) | `497806c404fcb849bbaabe4a7631fede14acf7f9` · [CSV-152] Check that the value is not null in CSVRecord.isSet(int) · RUN-A-007 PASS (EV-A-014) |
+| Build final | `mvn -B -ntp` → BUILD SUCCESS · 1650 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-008 PASS (EV-A-015) |
+| PR final HEAD SHA | `497806c404fcb849bbaabe4a7631fede14acf7f9` (antes `5b1525080648d21d80dea4c14863105eaf4caa71`) |
 | PR original | https://github.com/apache/commons-csv/pull/652 · [CSV-152] CSVRecord.isSet(String) returns false when the value is null |
 | Fecha/hora de apertura | 2026-12-11 13:03 (UTC-6) · 2026-12-11T19:03:06Z (EV-A-010) |
-| Estado | Abierto, sin conflictos con la base, sin revisiones aún (al 2026-12-11). PR creado ≠ aprobado o fusionado |
+| Estado | Abierto, 5 commits, sin conflictos con la base; en discusión con el mantenedor (al 2026-12-11). PR creado ≠ aprobado o fusionado |
 | CI | Java CI, CodeQL y Dependency Review en "action_required": GitHub Actions espera la aprobación de un mantenedor por ser la primera contribución. Build local equivalente: EV-A-009 |
 
 ## Persona B · Maykel Meoño González
