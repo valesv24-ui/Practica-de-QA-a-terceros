@@ -21,16 +21,18 @@ Práctica QA de terceros y contribución a software libre
 |---|---|
 | Fork | https://github.com/valesv24-ui/commons-csv |
 | Issue | https://issues.apache.org/jira/browse/CSV-152 |
-| Ramas | `valesv24-ui:CSV-152-isSet-null` → `apache:master` (rama creada desde el baseline `e4e283337c8284782d64918b34b922bef70fca08`) |
-| Commit 1 (test que falla) | `b2e00b185565c6c90635d8dd17f662e18c3fa8cf` · [CSV-152] Add test for CSVRecord.isSet(String) with a null value · RUN-A-002 FAIL (EV-A-003) |
-| Commit 2 (corrección) | `06eb21d7ebb8b652f56a699947db08485ad7e685` · [CSV-152] Check that the value is not null in CSVRecord.isSet(String) · RUN-A-003 PASS (EV-A-004) |
-| Commit 3 (changes.xml) | `03be58df198b6a28565334218bb4270b711170ee` · [CSV-152] Add changes.xml entry (amend tras revisión de Maykel: orden de atributos; reemplaza a `056529e6ed5aa0bdb044ce4bca861b7a7b0284be`) |
+| Ramas | `valesv24-ui:CSV-152-isSet-null` → `apache:master` (rama creada desde el baseline `e4e283337c8284782d64918b34b922bef70fca08`; rebase el 2026-12-11) |
+| Commit 1 antes del rebase (test que falla) | `b2e00b185565c6c90635d8dd17f662e18c3fa8cf` · [CSV-152] Add test for CSVRecord.isSet(String) with a null value · RUN-A-002 FAIL (EV-A-003) |
+| Commit 2 antes del rebase (corrección) | `06eb21d7ebb8b652f56a699947db08485ad7e685` · [CSV-152] Check that the value is not null in CSVRecord.isSet(String) · RUN-A-003 PASS (EV-A-004) |
+| Commit 3 antes del rebase (changes.xml) | `03be58df198b6a28565334218bb4270b711170ee` · [CSV-152] Add changes.xml entry (amend tras revisión de Maykel: orden de atributos; reemplaza a `056529e6ed5aa0bdb044ce4bca861b7a7b0284be`) |
 | No regresión | `mvn -B -ntp` sobre `056529e6ed5aa0bdb044ce4bca861b7a7b0284be` → BUILD SUCCESS · 990 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-004 PASS (EV-A-005) |
-| PR final HEAD SHA | _pendiente_ |
-| PR original | _pendiente_ (https://github.com/apache/commons-csv/pull/NUMBER) |
-| Fecha/hora de apertura | _pendiente_ |
-| Estado | _pendiente_ |
-| CI | _pendiente_ |
+| Rebase sobre upstream | Base del PR: `a8e8154e2a6deeeac20d9d2ca0938f6eda53d5c2` (upstream/master al 2026-12-11). Conflicto en changes.xml resuelto conservando las entradas de upstream. Commits tras el rebase: test `1acfeb1267cb92de8dee3634efc3fe8ec5f2ca11` · fix `165492a3677f430bb19a31d480a242a3dd24f839` · changes.xml `5b1525080648d21d80dea4c14863105eaf4caa71` |
+| Build post-rebase | `mvn -B -ntp` → BUILD SUCCESS · 1649 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-005 PASS (EV-A-009) |
+| PR final HEAD SHA | `5b1525080648d21d80dea4c14863105eaf4caa71` |
+| PR original | https://github.com/apache/commons-csv/pull/652 · [CSV-152] CSVRecord.isSet(String) returns false when the value is null |
+| Fecha/hora de apertura | 2026-12-11 13:03 (UTC-6) · 2026-12-11T19:03:06Z (EV-A-010) |
+| Estado | Abierto, sin conflictos con la base, sin revisiones aún (al 2026-12-11). PR creado ≠ aprobado o fusionado |
+| CI | Java CI, CodeQL y Dependency Review en "action_required": GitHub Actions espera la aprobación de un mantenedor por ser la primera contribución. Build local equivalente: EV-A-009 |
 
 ## Persona B · Maykel Meoño González
 
