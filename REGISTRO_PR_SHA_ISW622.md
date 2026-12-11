@@ -24,7 +24,7 @@ Práctica QA de terceros y contribución a software libre
 | Ramas | `valesv24-ui:CSV-152-isSet-null` → `apache:master` (rama creada desde el baseline `e4e283337c8284782d64918b34b922bef70fca08`) |
 | Commit 1 (test que falla) | `b2e00b185565c6c90635d8dd17f662e18c3fa8cf` · [CSV-152] Add test for CSVRecord.isSet(String) with a null value · RUN-A-002 FAIL (EV-A-003) |
 | Commit 2 (corrección) | `06eb21d7ebb8b652f56a699947db08485ad7e685` · [CSV-152] Check that the value is not null in CSVRecord.isSet(String) · RUN-A-003 PASS (EV-A-004) |
-| Commit 3 (changes.xml) | `056529e6ed5aa0bdb044ce4bca861b7a7b0284be` · [CSV-152] Add changes.xml entry |
+| Commit 3 (changes.xml) | `03be58df198b6a28565334218bb4270b711170ee` · [CSV-152] Add changes.xml entry (amend tras revisión de Maykel: orden de atributos; reemplaza a `056529e6ed5aa0bdb044ce4bca861b7a7b0284be`) |
 | No regresión | `mvn -B -ntp` sobre `056529e6ed5aa0bdb044ce4bca861b7a7b0284be` → BUILD SUCCESS · 990 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-004 PASS (EV-A-005) |
 | PR final HEAD SHA | _pendiente_ |
 | PR original | _pendiente_ (https://github.com/apache/commons-csv/pull/NUMBER) |
@@ -55,6 +55,7 @@ Práctica QA de terceros y contribución a software libre
 
 - Cuentas de Jira solicitadas por el portal de autoservicio de la ASF el 2026-12-05. Cuenta de Valery aprobada (verificada el 2026-12-08).
 - Al 2026-12-09, `upstream/master` avanzó a `a8e8154e2a6deeeac20d9d2ca0938f6eda53d5c2` (23 commits después del baseline; ninguno cambia `CSVRecord.isSet(String)`). Antes de abrir el PR se hará rebase sobre `upstream/master` y se registrará aquí el nuevo SHA base.
+- 2026-12-11: revisión cruzada. Maykel comentó los commits de CSV-152 (orden de atributos en changes.xml, corregido con amend; consistencia de isSet(int), planteada en Jira y en la descripción del PR). Valery comentó los commits de CSV-165 (EV-A-007).
 - No usar SHA abreviados. Actualizar el HEAD final si hay pushes posteriores al PR.
 - "PR creado" no equivale a "PR aprobado o fusionado".
 - Cuenta de Jira de Maykel activa (usuario `maykelmg0311`, verificada el 2026-12-10).
