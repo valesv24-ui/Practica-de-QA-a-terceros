@@ -62,7 +62,7 @@ Práctica QA de terceros y contribución a software libre
 
 ## Notas
 
-- Cuentas de Jira solicitadas por el portal de autoservicio de la ASF el 2026-12-05. Cuenta de Valery aprobada (verificada el 2026-12-08).
+- Cuentas de Jira solicitadas por el portal de autoservicio de la ASF el 2026-12-05. Cuenta de Valery (vsalasv24) creada el 2026-12-05 a las 11:44 (EV-A-002); primer ingreso el 2026-12-08.
 - Al 2026-12-09, `upstream/master` avanzó a `a8e8154e2a6deeeac20d9d2ca0938f6eda53d5c2` (23 commits después del baseline; ninguno cambia `CSVRecord.isSet(String)`). Antes de abrir el PR se hará rebase sobre `upstream/master` y se registrará aquí el nuevo SHA base.
 - 2026-12-11: revisión cruzada. Maykel comentó los commits de CSV-152 (orden de atributos en changes.xml, corregido con amend; consistencia de isSet(int), planteada en Jira y en la descripción del PR). Valery comentó los commits de CSV-165 (EV-A-007).
 - No usar SHA abreviados. Actualizar el HEAD final si hay pushes posteriores al PR.
