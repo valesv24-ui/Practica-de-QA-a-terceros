@@ -40,7 +40,7 @@ Práctica QA de terceros y contribución a software libre
 | Commit 8 (lógica original + Javadoc) | `398e24f4a9992e2e6982ced80bc5ea8e82f98016` · [CSV-152] Keep isSet as a field presence check and clarify its Javadoc |
 | Build final | `mvn -B -ntp` → BUILD SUCCESS · 1649 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-017 PASS (EV-A-019) |
 | PR final HEAD SHA | `398e24f4a9992e2e6982ced80bc5ea8e82f98016` (antes `36da0902f7fc60a2a2b4e30728bc9929e0b0042c`, `497806c404fcb849bbaabe4a7631fede14acf7f9` y `5b1525080648d21d80dea4c14863105eaf4caa71`) |
-| PR original | https://github.com/apache/commons-csv/pull/652 · [CSV-152] CSVRecord.isSet() returns false when the value is null (título actualizado el 2026-12-11 al incluir isSet(int)) |
+| PR original | https://github.com/apache/commons-csv/pull/652 · [CSV-152] [javadoc] Clarify that CSVRecord.isSet() tests field presence (título final; antes "CSVRecord.isSet(String) returns false when the value is null" y "CSVRecord.isSet() returns false when the value is null") |
 | Fecha/hora de apertura | 2026-12-11 13:03 (UTC-6) · 2026-12-11T19:03:06Z (EV-A-010) |
 | Estado | Abierto, 8 commits, sin conflictos con la base. El cambio final es una aclaración del Javadoc de isSet y un test del contrato; la corrección de código se retiró por decisión del mantenedor (al 2026-12-11). PR creado ≠ aprobado o fusionado |
 | CI | Java CI, CodeQL y Dependency Review en "action_required": GitHub Actions espera la aprobación de un mantenedor por ser la primera contribución. Build local equivalente: EV-A-009 |
@@ -56,13 +56,21 @@ Práctica QA de terceros y contribución a software libre
 | Corridas previas del baseline | RUN-B-02 FAIL, 3 fallos (EV-B-002) · RUN-B-03 FAIL, 3 fallos (EV-B-004) · RUN-B-04 FAIL, 2 fallos (EV-B-005). Causa: saltos de línea CRLF y codificación Cp1252 en Windows |
 | Reproducción del issue | `CSVFormat.RFC4180.format("", "", "", "")` imprime `"",,,` · RUN-B-01 (EV-B-003) |
 | Issue | https://issues.apache.org/jira/browse/CSV-165 |
-| Ramas | `maykel0:CSV-165-empty-record` → `apache:master` (rama pendiente de crear) |
-| Commits de mejora | _pendiente_ |
-| PR final HEAD SHA | _pendiente_ |
-| PR original | _pendiente_ |
-| Fecha/hora de apertura | _pendiente_ |
-| Estado | _pendiente_ |
-| CI | _pendiente_ |
+| Ramas | `maykel0:CSV-165-empty-record` → `apache:master` (rama creada desde `a8e8154e2a6deeeac20d9d2ca0938f6eda53d5c2`) |
+| Commit 1 (test) | `09373f673bbdecc74edde01f1546af45a1d02f37` · [CSV-165] Add test for a record with several empty values |
+| Commit 2 (test) | `ce11973427671b18f6bd0c6d3c8e97d885e7fb43` · [CSV-165] Add test for a record with a single empty value |
+| Commit 3 (corrección) | `b4f710ffd7001f9a0e081343dfc24b03f29934cf` · [CSV-165] Omit quotes for an empty first value in records with several values |
+| Commit 4 (changes.xml) | `9b3d031ea6bfdd0ab67981add86605e60199270b` · [CSV-165] Add changes.xml entry |
+| Revisión cruzada | 2026-12-11: Valery dejó 4 comentarios (printRecord(Stream), justificación de pruebas existentes, lectura de vuelta, estilo) (EV-A-007). Atendidos en los commits 5 a 7 |
+| Commit 5 (tests Stream) | `faa48b84ecd575c295ce8cec783f0e444b8d1127` · [CSV-165] Add tests for printRecord(Stream) |
+| Commit 6 (corrección Stream) | `61195996866fdcf30125b52a022e06b27d10879b` · [CSV-165] Apply the empty first value rule to printRecord(Stream) |
+| Commit 7 (tests) | `d4f49b367f285443a881822681231b962b74ae51` · [CSV-165] Simplify JiraCsv165Test and check the unquoted record is read back |
+| Build final | `mvn` → BUILD SUCCESS · 1652 pruebas, 0 fallos (reportado por Maykel; _pendiente: agregar el log a evidencias_) |
+| PR final HEAD SHA | `d4f49b367f285443a881822681231b962b74ae51` |
+| PR original | https://github.com/apache/commons-csv/pull/653 · [CSV-165] Omit quotes for an empty first value in records with several values |
+| Fecha/hora de apertura | 2026-12-11 18:57 (UTC-6) · 2026-12-12T00:57:58Z |
+| Estado | Abierto, 7 commits, sin revisiones aún (al 2026-12-11). PR creado ≠ aprobado o fusionado |
+| CI | Java CI, CodeQL y Dependency Review en "action_required" (primera contribución; esperan aprobación de un mantenedor) |
 
 ## Notas
 
