@@ -35,10 +35,14 @@ Práctica QA de terceros y contribución a software libre
 | Revisión del mantenedor en el PR | 2026-12-11: Gary D. Gregory dejó 3 comentarios (reformular el Javadoc de los dos isSet y unir los dos tests). Atendidos en el commit 6 |
 | Commit 6 (revisión) | `36da0902f7fc60a2a2b4e30728bc9929e0b0042c` · [CSV-152] Reword isSet Javadoc and merge the null value tests |
 | Build tras la revisión | `mvn -B -ntp` → BUILD SUCCESS · 1649 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-015 PASS (EV-A-017) |
-| PR final HEAD SHA | `36da0902f7fc60a2a2b4e30728bc9929e0b0042c` (antes `497806c404fcb849bbaabe4a7631fede14acf7f9` y `5b1525080648d21d80dea4c14863105eaf4caa71`) |
+| Decisión del mantenedor | 2026-12-11: G. Gregory indicó que isSet() comprueba la presencia del campo (un campo presente con null y uno faltante son estados distintos) y que prefiere aclarar el comportamiento existente. Se conserva la lógica original |
+| Commit 7 (test del contrato) | `746dd54528f5acb30071d1f112d05fcfadbb6801` · [CSV-152] Test that isSet reports present null fields as set · RUN-A-016 FAIL (EV-A-018) |
+| Commit 8 (lógica original + Javadoc) | `398e24f4a9992e2e6982ced80bc5ea8e82f98016` · [CSV-152] Keep isSet as a field presence check and clarify its Javadoc |
+| Build final | `mvn -B -ntp` → BUILD SUCCESS · 1649 pruebas, 0 fallos, 0 errores, 11 omitidas · RUN-A-017 PASS (EV-A-019) |
+| PR final HEAD SHA | `398e24f4a9992e2e6982ced80bc5ea8e82f98016` (antes `36da0902f7fc60a2a2b4e30728bc9929e0b0042c`, `497806c404fcb849bbaabe4a7631fede14acf7f9` y `5b1525080648d21d80dea4c14863105eaf4caa71`) |
 | PR original | https://github.com/apache/commons-csv/pull/652 · [CSV-152] CSVRecord.isSet() returns false when the value is null (título actualizado el 2026-12-11 al incluir isSet(int)) |
 | Fecha/hora de apertura | 2026-12-11 13:03 (UTC-6) · 2026-12-11T19:03:06Z (EV-A-010) |
-| Estado | Abierto, 6 commits, sin conflictos con la base; revisado por el mantenedor y comentarios atendidos (al 2026-12-11). PR creado ≠ aprobado o fusionado |
+| Estado | Abierto, 8 commits, sin conflictos con la base. El cambio final es una aclaración del Javadoc de isSet y un test del contrato; la corrección de código se retiró por decisión del mantenedor (al 2026-12-11). PR creado ≠ aprobado o fusionado |
 | CI | Java CI, CodeQL y Dependency Review en "action_required": GitHub Actions espera la aprobación de un mantenedor por ser la primera contribución. Build local equivalente: EV-A-009 |
 
 ## Persona B · Maykel Meoño González
