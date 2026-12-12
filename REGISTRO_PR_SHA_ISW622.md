@@ -65,7 +65,7 @@ Práctica QA de terceros y contribución a software libre
 | Commit 5 (tests Stream) | `faa48b84ecd575c295ce8cec783f0e444b8d1127` · [CSV-165] Add tests for printRecord(Stream) |
 | Commit 6 (corrección Stream) | `61195996866fdcf30125b52a022e06b27d10879b` · [CSV-165] Apply the empty first value rule to printRecord(Stream) |
 | Commit 7 (tests) | `d4f49b367f285443a881822681231b962b74ae51` · [CSV-165] Simplify JiraCsv165Test and check the unquoted record is read back |
-| Build final | `mvn` → BUILD SUCCESS · 1652 pruebas, 0 fallos (reportado por Maykel; _pendiente: agregar el log a evidencias_) |
+| Build final | `mvn` sobre `d4f49b367f285443a881822681231b962b74ae51` → BUILD SUCCESS · 1652 pruebas, 0 fallos, 11 omitidas · RUN-B-21 PASS (EV-B-017). Ciclo TDD documentado en EV-B-009 a EV-B-016 |
 | PR final HEAD SHA | `d4f49b367f285443a881822681231b962b74ae51` |
 | PR original | https://github.com/apache/commons-csv/pull/653 · [CSV-165] Omit quotes for an empty first value in records with several values |
 | Fecha/hora de apertura | 2026-12-11 18:57 (UTC-6) · 2026-12-12T00:57:58Z |
